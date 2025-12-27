@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>EduLibrary | Resources</title>
+<link rel="stylesheet" href="common.css">
+<link rel="stylesheet" href="resources.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html">Welcome</a>
+  <a href="features.html">Features</a>
+  <a class="active" href="resources.html">Resources</a>
+  <a href="feedback.html">Feedback</a>
+  <a href="login.html">Login</a>
+</nav>
+
+<section class="page-header">
+    <h1>Library Resources</h1>
+    <p>Browse textbooks, notes, and research papers.</p>
+</section>
+
+<section class="filter-bar">
+    <input type="text" id="searchInput" placeholder="🔍 Search resources...">
+    <select id="subjectFilter">
+        <option>All Subjects</option>
+        <option>Computer Science</option>
+        <option>Mathematics</option>
+        <option>Artificial Intelligence</option>
+    </select>
+    <select id="typeFilter">
+        <option>All Types</option>
+        <option>PDF</option>
+        <option>PPT</option>
+        <option>DOC</option>
+    </select>
+</section>
+
+<section class="resource-grid">
+    <div class="resource-card">
+        <span class="badge pdf">PDF</span>
+        <h3>Data Structures Notes</h3>
+        <p>Computer Science</p>
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+        <button>⬇ Download</button>
+    </div>
+    <div class="resource-card">
+        <span class="badge ppt">PPT</span>
+        <h3>Operating Systems</h3>
+        <p>Computer Science</p>
+        <div class="rating">⭐⭐⭐⭐</div>
+        <button>⬇ Download</button>
+    </div>
+    <div class="resource-card">
+        <span class="badge pdf">PDF</span>
+        <h3>AI Mathematics Guide</h3>
+        <p>Mathematics</p>
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+        <button>⬇ Download</button>
+    </div>
+</section>
+
+<footer>© 2025 EduLibrary | FEDF Mini Project</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Event Registration</title>
+  <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <header class="head">
+        <h1>Sign up</h1>
+        <p class="sub">Please fill all <strong>*</strong> mandatory fields.</p>
+      </header>
+
+      <form id="regForm" novalidate>
+        <div class="overlay"></div>
+        <div class="grid">
+
+          <label class="field">
+            <span class="label">Name <span class="req">*</span></span>
+            <input id="name" name="name" type="text" placeholder="Full name">
+            <div class="error" id="err-name"></div>
+          </label>
+
+          <label class="field">
+            <span class="label">Email <span class="req">*</span></span>
+            <input id="email" name="email" type="email" placeholder="you@example.com">
+            <div class="error" id="err-email"></div>
+          </label>
+
+          <label class="field">
+            <span class="label">Phone</span>
+            <input id="phone" name="phone" type="tel" placeholder="10-digit number (optional)">
+            <div class="error" id="err-phone"></div>
+          </label>
+
+         
+
+
+          <label class="field">
+            <span class="label">Date of birth <span class="req">*</span></span>
+            <input id="date" name="date" type="date">
+            <div class="error" id="err-date"></div>
+          </label>
+
+        </div>
+
+        <label class="checkbox">
+          <input id="terms" name="terms" type="checkbox">
+          <span class="check-ui" aria-hidden="true"></span>
+          <span class="check-label">I agree to terms <span class="req">*</span></span>
+        </label>
+        <div class="error" id="err-terms"></div>
+
+        <div class="actions">
+          <button type="reset" class="btn ghost">Reset</button>
+          <button type="submit" class="btn">Submit</button>
+        </div>
+      </form>
+
+      <div id="toast" class="toast" aria-live="polite" role="status" style="display:none">
+        Registration successful!
+      </div>
+
+    </section>
+  </main>
+
+  <script src="signup.js"></script>
+</body>
+</html>

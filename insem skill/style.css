@@ -1,0 +1,84 @@
+body
+{
+    font-family: Arial;
+    margin: 0;
+    background-color: lightgray;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.header
+{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
+.album
+{
+    display: flex;
+    padding: 30px;
+    flex: 1;
+}
+
+
+.cover img
+{
+    width: 200px;
+    margin-right: 30px;
+}
+
+
+.details
+{
+    background-color: white;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+
+.details h2
+{
+    margin-top: 0;
+}
+
+
+.details ul
+{
+    padding-left: 20px;
+}
+
+
+.details li
+{
+    margin-bottom: 8px;
+}
+
+
+.footer
+{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
+
+/* Responsive design */
+
+@media screen and (max-width: 600px)
+{
+    .album
+    {
+        flex-direction: column;
+    }
+
+    .cover img
+    {
+        margin-bottom: 20px;
+    }
+}
